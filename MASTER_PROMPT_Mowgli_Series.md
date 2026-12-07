@@ -39,12 +39,19 @@ References: 2 reels of «Фон Барон» (RU) and 2 of «Елементар�
 | Speech | continuous from 0.0 s to the end; pauses under 1 s except one beat before the callback |
 | Speech rate | 2.0-2.3 words/s, so about 230-260 spoken words for 1:50 |
 | Expert vs hero | Kaa about 75-80% of words; Mowgli short lines |
-| On-screen hosts | start, middle interjection, ending (about 30-40% of the time); the rest is inserts with voice-over |
+| On-screen hosts | ONLY in the hook, the middle interjection and the callback/ending (target 25-30% of the runtime); everything else is inserts with voice-over (see 4.1) |
 | Inserts | extreme close-ups of the key prop, flashback scenes with period crowds, documents, maps, number cards |
 | Loudness | voices normalised to about -16 LUFS each, final mix -14 LUFS |
 | Captions | 1-2 words at a time, ALL CAPS, white bold condensed sans with Cyrillic, thin dark outline/shadow, about 3.5% of frame height, centred at about 78-80% of frame height, inside platform safe zones, key word may be highlighted |
 | Graphics | year card "Країна, рік"; number cards on aged paper (big numbers, strike-through, stamp animations); all text rendered as real text in Remotion, never drawn by an image model |
 | Motion | no static frames anywhere: every shot moves (character animation, push-in, pan, parallax, light, animated overlay) |
+
+### 4.1 Explain WITHOUT the hosts in frame (my observation, 2026-12-07)
+In the reference reels most of the explanation runs over shots where the two hosts are not in frame: flashback scenes, props, documents, maps, number cards, one-off characters. This is the main production rule of the series:
+- Kaa's explanation is voice-over over inserts. Mowgli and Kaa appear in frame only where the joke needs their faces: hook, reversal, interjection, callback, closing beat.
+- Inserts need no lip-sync, so they are generated silent, and the voice is laid in afterwards; sync problems disappear and clips are cheaper (3 s inserts, reuse, push-ins).
+- In-frame speaking shots are kept short (one line each, 2-5 s) and few (about 6-10 per episode).
+- When marking the shot map, label every shot VO (voice-over insert) or IN-FRAME; aim for at least 70% VO by duration.
 
 ## 5. SCRIPT BLUEPRINT (every episode)
 
@@ -96,7 +103,7 @@ QA before I see a draft: Whisper vs script word by word; captions within 0.2 s o
 ## 8. BUDGET (hard rules)
 
 - My Higgsfield credits are limited (Plus plan; about 164 credits left on 2026-12-07; monthly reset seemed to be around the 16-17th, check with the balance tool). ElevenLabs: Starter, 90,000 characters per month.
-- Before ANY paid call: check the balance, show a line-item table (model, count, seconds, credits each, total, balance after) and wait for my explicit OK. Stop if the total exceeds the remaining balance or the episode cap.
+- ALWAYS, before ANY render or paid call (Higgsfield images/video/upscale, ElevenLabs speech/voice changer/music/SFX): check the balance, calculate exactly what the job needs and show a line-item table: model, count, seconds or characters, credits each, total credits, ElevenLabs characters, balance after. Wait for my explicit OK. No exceptions, even for one test clip. Stop if the total exceeds the remaining balance or the episode cap.
 - Prices seen in my account (verify with the estimate tools before use): Kling 4.0 about 2.5 credits per second (5 s = 12.5, 3 s = 7.5); Kling 4.0 Flash cheaper; Nano Banana 2.1 image 2 credits.
 - Cheapest path first: reuse clips, split one clip into two cuts, motion with Remotion push-ins and parallax on still PNGs only where a moving clip is not essential (still must pass the motion check), regenerate only defective shots.
 - Test one shot before a batch. Never regenerate an approved asset unless I say so. Download every result immediately.
