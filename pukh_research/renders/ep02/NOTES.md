@@ -12,3 +12,8 @@
 Що виправити в промптах при перегенерації:
 - g1: «the moon visibly falls INTO the well in frame» і «round wooden well with a little shingled roof» в окремому плані.
 - g2: у плані 1 явно «the round window shows an empty dark sky with no moon»; у плані 4 «all village windows stay dark, only the well glows».
+
+| `g3_draft.mp4` (30–45 с) | `f47fdc48-7242-41de-9fb5-9c90dfcdc7dc` | Бурчун вийшов дуже добре (пояс, характер), місяць на дні підморгує, сова з «ліхтарями» в очах. Мінуси: у плані 1 **два Бурчуни** (другий скопійовано з ящика на аркуші); мишей немає; вікна села знову світяться; мишоловка не клацає по лапі |
+| `ep02_first_45s_draft.mp4` | — | Склейка 45 с |
+
+Виправлення для g3: аркуш Бурчуна обрізати до великої фігури зліва (без ящика) або додати «only ONE Burchun in the whole clip»; мишей описати в окремому плані крупніше.
