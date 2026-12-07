@@ -7,5 +7,6 @@
 | `01_reel_tutorial_ai_animator.md` | Ріл 1: туторіал Midjourney → Seedance 2.5, формула промпту «одне речення = одна дія» |
 | `02_reel_peaches_lia.md` | Ріл 2: мультфільм «Peaches & Lia», сюжет по таймкодах, чому він працює |
 | `04_seedance_guide.md` | **Чому в нас гірше, Seedance 2.5: шаблон, ціни, готові промпти «Місяць у криниці»** |
+| `05_refs_in_higgsfield.md` | ID референсів героїв у Higgsfield |
 | `03_new_pukh_stories.md` | **Формула для Пуха, 5 нових серій, повна розкадровка «Місяць у криниці» з промптами** |
 | `rea_video/reel1/`, `rea_video/reel2/` | Звіти інструмента (`report.html`), розкадровки, перші кадри кожного плану |
